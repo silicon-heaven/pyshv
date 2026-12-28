@@ -15,7 +15,7 @@
 
     pyproject = flakepy.lib.readPyproject ./. {
       # This extends mapping of python to nixpkgs package names, such as:
-      # pytest-asyncio = "pytest-asyncio_0_21";
+      myst-docutils = "myst-parser";
     };
 
     pypackage = pyproject.buildPackage {

@@ -7,8 +7,8 @@
 .. toctree::
     :maxdepth: 2
 
-    CHANGELOG
     template/index
     api
+    CHANGELOG
 
 :ref:`genindex`

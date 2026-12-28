@@ -19,7 +19,6 @@ extensions = [
     "sphinx.ext.viewcode",
     "sphinx.ext.todo",
     "sphinx_book_theme",
-    "sphinx_mdinclude",
 ]
 
 templates_path = ["_templates"]
