@@ -1,1 +1,2 @@
-.. mdinclude:: ../CHANGELOG.md
+.. include:: ../CHANGELOG.md
+    :parser: commonmark

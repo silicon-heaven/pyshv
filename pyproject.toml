@@ -37,8 +37,7 @@ test = [
 docs = [
   "sphinx",
   "sphinx-book-theme",
-  "sphinx-mdinclude",
-  "sphinx-multiversion",
+  "myst-docutils",
 ]
 
 [project.scripts]

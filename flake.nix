@@ -13,7 +13,9 @@
     forSystems = genAttrs (import systems);
     withPkgs = func: forSystems (system: func self.legacyPackages.${system});
 
-    pyproject = flakepy.lib.readPyproject ./. {};
+    pyproject = flakepy.lib.readPyproject ./. {
+      myst-docutils = "myst-parser";
+    };
 
     pypackage = pyproject.buildPackage (
       {
